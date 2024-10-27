@@ -16,13 +16,13 @@ Links:
 In dit gedeelte hebben we geleerd hoe je met het <a>-element een link maakt, welke functionaliteiten browsers gratis aanbieden (zoals openen in een nieuw venster met target="_blank"), en hoe je toetsenbordnavigatie gebruikt om links te volgen. Dit kan ik toepassen door altijd <a> te gebruiken voor navigatie in plaats van buttons voor het linken naar andere pagina's.
 
 Afbeeldingen:
-Hier leerden we hoe we afbeeldingen correct moeten toevoegen met <img> en waarom het alt-attribuut belangrijk is voor toegankelijkheid. We ontdekten dat de context bepaalt wat het beste alt-attribuut is. Ik kan dit toepassen door voor elke afbeelding in mijn project na te denken over wat de juiste beschrijving is of juist wanneer een lege alt geschikt is.
+Hier leerden we hoe we afbeeldingen correct moeten toevoegen met img element en waarom het alt-attribuut belangrijk is voor toegankelijkheid. We ontdekten dat de context bepaalt wat het beste alt-attribuut is. Ik kan dit toepassen door voor elke afbeelding in mijn project na te denken over wat de juiste beschrijving is of juist wanneer een lege alt geschikt is.
 
 Labels voor invoervelden:
-We hebben geleerd dat het koppelen van <label> aan een <input> de toegankelijkheid van formulieren enorm verbetert. Dit maakt het ook gemakkelijker voor gebruikers om op een veld te klikken, zelfs als ze de tekst in het label aanklikken. Ik kan dit toepassen in formulieren voor mijn website om de gebruiksvriendelijkheid te verhogen.
+We hebben geleerd dat het koppelen van label aan een input de toegankelijkheid van formulieren enorm verbetert. Dit maakt het ook gemakkelijker voor gebruikers om op een veld te klikken, zelfs als ze de tekst in het label aanklikken. Ik kan dit toepassen in formulieren voor mijn website om de gebruiksvriendelijkheid te verhogen.
 
 Headings:
-Door een goede hiërarchie in headings aan te houden (<h1> tot <h6>), wordt het voor schermlezers gemakkelijker om de structuur van de pagina te begrijpen. Ook tools zoals browsers kunnen hiermee automatisch een inhoudsopgave genereren. Dit kan ik toepassen door zorgvuldig na te denken over de structuur van mijn pagina's en headings correct te gebruiken.
+Door een goede hiërarchie in headings aan te houden (h1 tot h6), wordt het voor schermlezers gemakkelijker om de structuur van de pagina te begrijpen. Ook tools zoals browsers kunnen hiermee automatisch een inhoudsopgave genereren. Dit kan ik toepassen door zorgvuldig na te denken over de structuur van mijn pagina's en headings correct te gebruiken.
 
 Accordeons en <details>-element:
 We hebben geleerd hoe je het <details>-element kunt gebruiken om informatie in/uit te klappen zonder dat je veel JavaScript nodig hebt. Dit levert een eenvoudige en toegankelijke manier om informatie te verbergen en pas te tonen wanneer nodig. Ik kan dit toepassen in FAQ-secties of om lange stukken tekst netjes in te delen.

@@ -20,7 +20,7 @@ h1 element voor de hoofdsectie "FEATURED".
 h2 element voor de subsections "NEWEST WEBINARS" en "NEWEST CONTOURINGS".
 h3 element voor de specifieke webinars en contourings.
 
-Er is slechts één <h1>-element. De structuur is logisch zonder overslagen in de levels.
+Er is slechts één h1 element. De structuur is logisch zonder overslagen in de levels.
 
 <h2> HTML-validatie </h2>
 
@@ -33,4 +33,4 @@ De juiste HTML-structuur is gebruikt.
 
 header element voor de koptekst.
 footer element voor de voettekst.
-main element kan worden toegevoegd om de hoofdinhoud van de pagina beter te structureren. De elementen <section>, <article>, en <h1>-<h6> zijn correct toegepast.
+main element kan worden toegevoegd om de hoofdinhoud van de pagina beter te structureren. De elementen section, article, en h1 h6 zijn correct toegepast.

@@ -24,8 +24,8 @@ We hebben geleerd dat het koppelen van label aan een input de toegankelijkheid v
 Headings:
 Door een goede hiërarchie in headings aan te houden (h1 tot h6), wordt het voor schermlezers gemakkelijker om de structuur van de pagina te begrijpen. Ook tools zoals browsers kunnen hiermee automatisch een inhoudsopgave genereren. Dit kan ik toepassen door zorgvuldig na te denken over de structuur van mijn pagina's en headings correct te gebruiken.
 
-Accordeons en <details>-element:
-We hebben geleerd hoe je het <details>-element kunt gebruiken om informatie in/uit te klappen zonder dat je veel JavaScript nodig hebt. Dit levert een eenvoudige en toegankelijke manier om informatie te verbergen en pas te tonen wanneer nodig. Ik kan dit toepassen in FAQ-secties of om lange stukken tekst netjes in te delen.
+Accordeons en details element:
+We hebben geleerd hoe je het details element kunt gebruiken om informatie in/uit te klappen zonder dat je veel JavaScript nodig hebt. Dit levert een eenvoudige en toegankelijke manier om informatie te verbergen en pas te tonen wanneer nodig. Ik kan dit toepassen in FAQ-secties of om lange stukken tekst netjes in te delen.
 
 Pop-ups:
 We onderzochten verschillende manieren om pop-ups te maken met HTML, CSS, en JavaScript. Het gebruik van juiste focusbeheer en toegankelijkheidseisen is hier essentieel. Dit kan ik toepassen door ervoor te zorgen dat alle modale vensters die ik implementeer, goed werken met toetsenbordnavigatie en toegankelijkheidsopties.
